@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdelrahman Ashraf | تصميم مواقع تفاعلية وتطبيقات ويب (PWA)</title>
+    <meta name="theme-color" content="#0B4F9F">
+    <!-- خطوط Cairo و Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                        en: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            royal: '#0B4F9F',
+                            emerald: '#009B4D',
+                            turquoise: '#00B4A2'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased transition-colors duration-300">
+
+    <!-- الهيدر -->
+    <header class="sticky top-0 z-40 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+            <a href="#" class="flex items-center gap-2.5">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-royal to-brand-emerald text-white flex items-center justify-center font-en font-black text-base shadow-sm">
+                    AA
+                </div>
+                <div>
+                    <h1 dir="ltr" class="font-en text-sm sm:text-base font-black text-brand-royal dark:text-white leading-tight text-right">Abdelrahman Ashraf</h1>
+                    <p class="text-[10px] sm:text-xs font-bold text-brand-emerald">تصميم مواقع • تطبيقات ويب • فيديو</p>
+                </div>
+            </a>
+
+            <div class="flex items-center gap-2">
+                <button onclick="toggleTheme()" aria-label="تبديل الوضع الليلي والنهاري" class="w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-amber-300 flex items-center justify-center text-sm cursor-pointer transition hover:scale-105">
+                    <i id="themeIcon" class="fa-solid fa-moon"></i>
+                </button>
+                <a href="https://wa.me/201016542024?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20Abdelrahman%20Ashraf%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D9%85%D9%88%D9%82%D8%B9" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-[#25D366] hover:bg-[#1EBE5D] text-white font-extrabold text-xs shadow-sm flex items-center gap-1.5 transition">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>تواصل معي</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-16 space-y-16 sm:space-y-20">
+
+        <!-- الواجهة الرئيسية -->
+        <section class="text-center max-w-3xl mx-auto space-y-5">
+            <div class="inline-flex items-center gap-2 bg-white dark:bg-slate-900 border border-brand-emerald/30 px-4 py-1.5 rounded-full text-xs font-extrabold text-brand-royal dark:text-teal-300 shadow-xs">
+                <span class="w-2.5 h-2.5 rounded-full bg-brand-emerald animate-pulse"></span>
+                <span>متاح لاستلام مشاريع جديدة • شبين القناطر</span>
+            </div>
+
+            <h2 class="text-3xl sm:text-5xl font-black leading-tight text-slate-900 dark:text-white">
+                بحوّل شغلك لموقع <span class="text-brand-royal dark:text-sky-400">تفاعلي</span> و<span class="text-brand-emerald">تطبيق</span> على تليفون عميلك
+            </h2>
+
+            <p class="text-sm sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl mx-auto">
+                تصميم صفحات ومواقع احترافية للعيادات، معامل التحاليل، والبيزنس المحلي متجاوبة مع الموبايل، مع ربط مباشر بواتساب، قابلية التثبيت كتطبيق (PWA)، وإنتاج فيديوهات ترويجية.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+                <a href="#projects" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-brand-royal hover:bg-blue-800 text-white font-extrabold text-sm sm:text-base shadow-lg shadow-brand-royal/25 transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-layer-group"></i>
+                    <span>شاهد أعمالي</span>
+                </a>
+                <a href="https://wa.me/201016542024?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20Abdelrahman%20Ashraf%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A3%D9%88%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-white dark:bg-slate-900 border-2 border-brand-emerald/40 hover:border-brand-emerald text-brand-emerald font-extrabold text-sm sm:text-base transition flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span dir="ltr">01016542024</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- الخدمات -->
+        <section class="space-y-6">
+            <div class="text-center">
+                <h3 class="text-2xl sm:text-3xl font-black text-brand-royal dark:text-white">الخدمات اللي بقدمها</h3>
+                <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">حلول رقمية جاهزة تساعدك تزود حجوزاتك وتنظم عروضك</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                    <div class="w-12 h-12 rounded-2xl bg-blue-50 dark:bg-blue-950/60 text-brand-royal dark:text-sky-400 flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </div>
+                    <h4 class="font-black text-base mb-1.5">مواقع وتطبيقات ويب (PWA)</h4>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                        مواقع سريعة متجاوبة مع الموبايل، تفتح كأبلكيشن حقيقي على تليفون العميل باسم المعمل أو العيادة بدون متصفح.
+                    </p>
+                </div>
+
+                <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                    <div class="w-12 h-12 rounded-2xl bg-emerald-50 dark:bg-emerald-950/60 text-brand-emerald flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-tags"></i>
+                    </div>
+                    <h4 class="font-black text-base mb-1.5">تنظيم العروض والحجز عبر واتساب</h4>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                        جمع باقاتك وعروضك المتفرقة على فيسبوك في صفحة واحدة منظمة مع نموذج حجز يبعت البيانات مباشرة لواتسابك.
+                    </p>
+                </div>
+
+                <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                    <div class="w-12 h-12 rounded-2xl bg-teal-50 dark:bg-teal-950/60 text-brand-turquoise flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-clapperboard"></i>
+                    </div>
+                    <h4 class="font-black text-base mb-1.5">فيديوهات ترويجية وشاشات نهاية</h4>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                        مونتاج فيديوهات عمودية لـ Reels و TikTok بتعليق صوتي احترافي وشاشات نهاية (Ending Screens) مميزة لبراندك.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- معرض الأعمال -->
+        <section id="projects" class="space-y-7 scroll-mt-24">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+                <div>
+                    <span class="text-xs font-extrabold text-brand-emerald">Portfolio</span>
+                    <h3 class="text-2xl sm:text-3xl font-black text-brand-royal dark:text-white">أبرز الأعمال والمشاريع</h3>
+                </div>
+                <p class="text-xs text-slate-500 dark:text-slate-400">اضغط على أي مشروع للمعاينة أو طلب تصميم مشابه</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- المشروع 1: معمل د. سلمى أشرف -->
+                <article class="bg-white dark:bg-slate-900 rounded-3xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-gradient-to-br from-brand-royal via-[#0d5db8] to-brand-emerald p-5 flex flex-col justify-between text-white relative overflow-hidden">
+                            <span class="self-start text-[10px] font-extrabold bg-white/20 backdrop-blur-sm px-2.5 py-1 rounded-full">موقع + تطبيق PWA</span>
+                            <div>
+                                <p dir="ltr" class="font-en text-lg font-black text-right leading-tight">Dr. Salma Ashraf</p>
+                                <p class="text-xs text-teal-100 font-bold">معمل تحاليل طبية • شبين القناطر</p>
+                            </div>
+                        </div>
+                        <div class="p-5 space-y-2.5">
+                            <h4 class="font-black text-base text-slate-900 dark:text-white">معمل د. سلمى أشرف</h4>
+                            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                                صفحة تفاعلية متكاملة قابلة للتثبيت كتطبيق على الموبايل مع شريط تثبيت سفلي، محاكي محادثة واتساب، نموذج حجز زيارة منزلية، وصوت خلفي تفاعلي.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="text-[10px] font-bold bg-slate-100 dark:bg-slate-800 px-2 py-0.5 rounded-lg">HTML/Tailwind</span>
+                                <span class="text-[10px] font-bold bg-emerald-50 dark:bg-emerald-950/60 text-brand-emerald px-2 py-0.5 rounded-lg">PWA</span>
+                                <span class="text-[10px] font-bold bg-blue-50 dark:bg-blue-950/60 text-brand-royal dark:text-sky-400 px-2 py-0.5 rounded-lg">WhatsApp</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 flex items-center gap-2">
+                        <a href="https://wa.me/201016542024?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B4%D8%A8%D9%87%20%D9%85%D8%B9%D9%85%D9%84%20%D8%AF.%20%D8%B3%D9%84%D9%85%D9%89" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 rounded-xl bg-brand-royal hover:bg-blue-800 text-white text-xs font-extrabold text-center transition">
+                            اطلب تصميم مشابه
+                        </a>
+                    </div>
+                </article>
+
+                <!-- المشروع 2: صفحة تجميع عروض المعامل والعيادات -->
+                <article class="bg-white dark:bg-slate-900 rounded-3xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-gradient-to-br from-brand-turquoise to-brand-royal p-5 flex flex-col justify-between text-white">
+                            <span class="self-start text-[10px] font-extrabold bg-white/20 backdrop-blur-sm px-2.5 py-1 rounded-full">صفحة عروض وباقات</span>
+                            <div>
+                                <p class="text-lg font-black leading-tight">منصة عروض المعامل</p>
+                                <p class="text-xs text-teal-100 font-bold">تنظيم بوستات فيسبوك في رابط واحد</p>
+                            </div>
+                        </div>
+                        <div class="p-5 space-y-2.5">
+                            <h4 class="font-black text-base text-slate-900 dark:text-white">تجميع عروض وخصومات العيادات</h4>
+                            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                                حل عملي يجمع كل باقات الخصم المتفرقة على فيسبوك في واجهة واحدة سهلة التصفح للمريض مع زر حجز فوري.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="text-[10px] font-bold bg-slate-100 dark:bg-slate-800 px-2 py-0.5 rounded-lg">Mobile First</span>
+                                <span class="text-[10px] font-bold bg-teal-50 dark:bg-teal-950/60 text-brand-turquoise px-2 py-0.5 rounded-lg">UI/UX</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 flex items-center gap-2">
+                        <a href="https://wa.me/201016542024?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%B5%D9%81%D8%AD%D8%A9%20%D8%AA%D8%AC%D9%85%D9%8A%D8%B9%20%D8%B9%D8%B1%D9%88%D8%B6" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 rounded-xl bg-brand-emerald hover:bg-emerald-700 text-white text-xs font-extrabold text-center transition">
+                            اطلب تصميم مشابه
+                        </a>
+                    </div>
+                </article>
+
+                <!-- المشروع 3: فيديوهات ترويجية وشاشات نهاية -->
+                <article class="bg-white dark:bg-slate-900 rounded-3xl overflow-hidden border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-gradient-to-br from-slate-800 to-brand-emerald p-5 flex flex-col justify-between text-white">
+                            <span class="self-start text-[10px] font-extrabold bg-white/20 backdrop-blur-sm px-2.5 py-1 rounded-full">فيديو كاب كات</span>
+                            <div>
+                                <p class="text-lg font-black leading-tight">فيديو إعلاني + شاشة نهاية</p>
+                                <p class="text-xs text-emerald-100 font-bold">مقاس Reels / TikTok عمودي</p>
+                            </div>
+                        </div>
+                        <div class="p-5 space-y-2.5">
+                            <h4 class="font-black text-base text-slate-900 dark:text-white">محتوى فيديو دعائي للمعامل</h4>
+                            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                                إنتاج فيديوهات ترويجية بتعليق صوتي واضح ومونتاج عمودي نظيف مع شاشة نهاية احترافية تحتوي على اللوجو وأرقام التواصل.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-1">
+                                <span class="text-[10px] font-bold bg-slate-100 dark:bg-slate-800 px-2 py-0.5 rounded-lg">CapCut</span>
+                                <span class="text-[10px] font-bold bg-amber-50 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400 px-2 py-0.5 rounded-lg">Voiceover</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 flex items-center gap-2">
+                        <a href="https://wa.me/201016542024?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D8%AA%D8%B1%D9%88%D9%8A%D8%AC%D9%8A%20%D8%A3%D9%88%20%D8%B4%D8%A7%D8%B4%D8%A9%20%D9%86%D9%87%D8%A7%D9%8A%D8%A9" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-xs font-extrabold text-center transition">
+                            اطلب فيديو مشابه
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- قسم التواصل -->
+        <section class="bg-gradient-to-l from-brand-royal via-[#0B4687] to-brand-emerald rounded-3xl p-7 sm:p-10 text-white shadow-xl text-center sm:text-right">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                <div class="md:col-span-7 space-y-2">
+                    <h3 class="text-2xl sm:text-3xl font-black">جاهز تبدأ مشروعك؟</h3>
+                    <p class="text-xs sm:text-sm text-sky-100">
+                        تواصل معي مباشرة على واتساب أو موبايل لتنفيذ موقعك التفاعلي أو الفيديو الترويجي الخاص ببيزنسك.
+                    </p>
+                </div>
+                <div class="md:col-span-5 flex flex-col gap-2.5">
+                    <a href="https://wa.me/201016542024" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-5 rounded-2xl bg-[#25D366] hover:bg-[#1EBE5D] text-white font-black text-sm shadow-lg flex items-center justify-center gap-2 transition">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span>راسلني على واتساب</span>
+                    </a>
+                    <div class="grid grid-cols-2 gap-2.5">
+                        <a href="tel:01016542024" class="py-3 px-4 rounded-2xl bg-white text-brand-royal font-extrabold text-xs flex items-center justify-center gap-1.5 transition hover:bg-slate-100">
+                            <i class="fa-solid fa-phone"></i>
+                            <span dir="ltr">01016542024</span>
+                        </a>
+                        <button onclick="copyLink()" class="py-3 px-4 rounded-2xl bg-white/15 hover:bg-white/25 text-white font-extrabold text-xs flex items-center justify-center gap-1.5 cursor-pointer transition">
+                            <i class="fa-solid fa-link"></i>
+                            <span>نسخ رابط البورتفوليو</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-slate-200 dark:border-slate-800 py-6 text-center text-xs text-slate-500 dark:text-slate-400">
+        <p class="font-bold text-slate-700 dark:text-slate-200"><span dir="ltr" class="font-en">Abdelrahman Ashraf</span> • تصميم مواقع وتطبيقات ويب</p>
+        <p class="mt-1">جميع الحقوق محفوظة © 2026</p>
+    </footer>
+
+    <!-- إشعار نسخ الرابط -->
+    <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-slate-900 text-white text-xs font-bold px-5 py-2.5 rounded-full shadow-xl">
+        تم نسخ الرابط بنجاح!
+    </div>
+
+    <script>
+        function toggleTheme() {
+            const html = document.documentElement;
+            const icon = document.getElementById('themeIcon');
+            html.classList.toggle('dark');
+            if (html.classList.contains('dark')) {
+                icon.className = 'fa-solid fa-sun';
+            } else {
+                icon.className = 'fa-solid fa-moon';
+            }
+        }
+
+        function copyLink() {
+            navigator.clipboard?.writeText(window.location.href).catch(() => {});
+            const t = document.getElementById('toast');
+            t.classList.remove('hidden');
+            setTimeout(() => t.classList.add('hidden'), 2500);
+        }
+    </script>
+</body>
+</html>
